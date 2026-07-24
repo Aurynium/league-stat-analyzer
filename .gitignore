@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Frontend / Node
+node_modules/
+.react-router/
+build/
+dist/
+*.tsbuildinfo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+.env.keys
+
+# Claude session state
+.claude/
